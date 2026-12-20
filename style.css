@@ -1,3 +1,10 @@
+@font-face {
+  font-family: 'Monocraft';
+  src: url('assets/Monocraft.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
 :root {
   --wiki-bg: #1e1e1e;
   --wiki-sidebar: #161616;
@@ -69,7 +76,7 @@ a:hover {
 
 .sidebar-logo span {
   display: block;
-  font-family: 'Lucida Console', 'Consolas', 'Courier New', monospace
+  font-family: 'Monocraft', monospace
 , monospace;
   font-size: 0.85rem;
   color: #fff;
@@ -327,7 +334,7 @@ a:hover {
 }
 
 .wiki-welcome-box h2 {
-  font-family: 'Lucida Console', 'Consolas', 'Courier New', monospace
+  font-family: 'Monocraft', monospace
 , monospace;
   font-size: 1.15rem;
   margin: 8px 0 6px;
@@ -359,7 +366,7 @@ a:hover {
   font-weight: 700;
   text-align: center;
   padding: 8px;
-  font-family: 'Lucida Console', 'Consolas', 'Courier New', monospace
+  font-family: 'Monocraft', monospace
 , monospace;
 }
 
