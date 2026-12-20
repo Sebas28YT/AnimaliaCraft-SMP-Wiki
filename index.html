@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnimaliaCraft SMP Wiki</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wiki-wrapper">
+    <!-- SIDEBAR -->
+    <aside class="wiki-sidebar">
+      <a href="index.html" class="sidebar-logo">
+        <img src="assets/icon.png" alt="ACSMP Wiki" onerror="this.style.display='none'" />
+        <span>ACSMP WIKI</span>
+      </a>
+
+      <div class="sidebar-box">
+        <div class="sidebar-box-title">Navegación</div>
+        <ul class="sidebar-list">
+          <li><a href="index.html">Página principal</a></li>
+          <li><a href="article.html?id=chronicle-l1">Crónica L.1</a></li>
+          <li><a href="#" id="random-page-link">Página aleatoria</a></li>
+          <li><a href="https://sebas28yt.github.io/AnimaliaCraftSMP/" target="_blank">Sitio Oficial ↗</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-box">
+        <div class="sidebar-box-title">Enciclopedia</div>
+        <ul class="sidebar-list">
+          <li><a href="article.html?id=ebony-wood">Bloques y Ébano</a></li>
+          <li><a href="article.html?id=hydration-lemon">Hidratación y Cultivos</a></li>
+          <li><a href="article.html?id=soldier-armor">Armadura de Soldado</a></li>
+          <li><a href="article.html?id=bat-weapon">Armas y Bate</a></li>
+          <li><a href="article.html?id=professions">Las 8 Profesiones</a></li>
+          <li><a href="article.html?id=infected-variants">Infectados y Barnacles</a></li>
+          <li><a href="article.html?id=bosses">Jefes</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <div>
+      <header class="wiki-topbar">
+        <div class="wiki-tabs">
+          <a href="index.html" class="wiki-tab active">Portada</a>
+          <a href="article.html?id=chronicle-l1" class="wiki-tab">Lore</a>
+          <a href="https://github.com" target="_blank" class="wiki-tab">GitHub</a>
+        </div>
+
+        <div class="wiki-search-wrap">
+          <input type="text" id="wiki-search" class="wiki-search-input" placeholder="Buscar en AnimaliaCraft SMP Wiki..." autocomplete="off" />
+          <div id="wiki-search-results" class="wiki-search-results"></div>
+        </div>
+      </header>
+
+      <main class="wiki-main">
+        <div class="wiki-grid-layout">
+          <div>
+            <!-- TOP BANNERS -->
+            <div class="wiki-banners">
+              <div class="banner-card">
+                <div class="banner-header">
+                  <span>🌳 Bosque de Ébano & Sed</span>
+                  <span class="badge-latest">Actual</span>
+                </div>
+                <img src="assets/lore-spawn.jpg" alt="Actualización Actual" class="banner-img" />
+                <div class="banner-footer">
+                  <a href="article.html?id=ebony-wood">Madera de Ébano</a>
+                  <a href="article.html?id=hydration-lemon">Limonero</a>
+                  <a href="article.html?id=soldier-armor">Armadura</a>
+                </div>
+              </div>
+
+              <div class="banner-card">
+                <div class="banner-header">
+                  <span>🔥 S.P.A.W.N. & Jefes</span>
+                  <span class="badge-upcoming">En Desarrollo</span>
+                </div>
+                <img src="assets/lore-spawn.jpg" alt="Próximamente" class="banner-img" style="filter: hue-rotate(25deg);" />
+                <div class="banner-footer">
+                  <a href="article.html?id=bosses">El Gran Exégeta</a>
+                  <a href="article.html?id=infected-variants">Barnacles</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- CATEGORY GRID -->
+            <div class="category-grid">
+              <a href="article.html?id=professions" class="cat-tile">
+                <div class="cat-icon-box">🪖</div>
+                <span>Profesiones</span>
+              </a>
+              <a href="article.html?id=infected-variants" class="cat-tile">
+                <div class="cat-icon-box">☣️</div>
+                <span>Infectados</span>
+              </a>
+              <a href="article.html?id=ebony-wood" class="cat-tile">
+                <div class="cat-icon-box">🪵</div>
+                <span>Bloques</span>
+              </a>
+              <a href="article.html?id=hydration-lemon" class="cat-tile">
+                <div class="cat-icon-box">🍋</div>
+                <span>Ítems y Sed</span>
+              </a>
+              <a href="article.html?id=soldier-armor" class="cat-tile">
+                <div class="cat-icon-box">🛡️</div>
+                <span>Armaduras</span>
+              </a>
+              <a href="article.html?id=bat-weapon" class="cat-tile">
+                <div class="cat-icon-box">🏏</div>
+                <span>Armas</span>
+              </a>
+              <a href="article.html?id=bosses" class="cat-tile">
+                <div class="cat-icon-box">👁️</div>
+                <span>Jefes</span>
+              </a>
+              <a href="article.html?id=chronicle-l1" class="cat-tile">
+                <div class="cat-icon-box">📜</div>
+                <span>Crónicas</span>
+              </a>
+            </div>
+
+            <!-- ABOUT BOX -->
+            <div class="wiki-box">
+              <div class="wiki-box-header">Sobre AnimaliaCraft SMP</div>
+              <div class="wiki-box-body">
+                <p style="margin-bottom: 10px;">
+                  <strong>AnimaliaCraft SMP</strong> es un Add-on narrativo y de supervivencia para <strong>Minecraft Bedrock Edition</strong> creado por <strong>Sebas28YT</strong>.
+                </p>
+                <p>
+                  Ambientado tras el <strong>Accidente de S.P.A.W.N.</strong> provocado por la alteración de la <strong>Eye Blossom</strong>, combina gestión de hidratación, biomas resistentes a explosiones, 8 profesiones tácticas con sistema multicapa optimizado y una historia profunda sobre dos humanidades.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN -->
+          <div>
+            <div class="wiki-welcome-box">
+              <img src="assets/icon.png" alt="Logo Wiki" style="width: 80px; image-rendering: pixelated;" onerror="this.style.display='none'" />
+              <h2>ANIMALIA CRAFT WIKI</h2>
+              <p style="font-size: 0.8rem; color: var(--wiki-muted); margin-bottom: 8px;">
+                La enciclopedia oficial del universo, mecánicas y desarrollo de ACSMP.
+              </p>
+              <div class="wiki-stats">8 artículos principales · 8 profesiones</div>
+            </div>
+
+            <div class="wiki-box">
+              <div class="wiki-box-header green">¿Sabías que...?</div>
+              <div class="wiki-box-body">
+                <ul>
+                  <li>...la <strong>madera de Ébano</strong> posee alta resistencia a explosiones y sus texturas están inspiradas en la obsidiana?</li>
+                  <li>...el sistema multicapa redujo el peso de texturas en un <strong>75,5 %</strong> (pasando de 110 a solo 27)?</li>
+                  <li>...<strong>Jhonnathan</strong> fue el único sobreviviente de la Base Militar porque estaba encerrado en la caseta de vigilancia vehicular?</li>
+                  <li>...consumir manzanas o limones restaura <strong>0,5 unidades</strong> de hidratación?</li>
+                  <li>...en el universo de ACSMP no existen médicos separados, por lo que los <strong>Científicos</strong> ejercen la medicina?</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+</body>
+</html>

@@ -1,0 +1,398 @@
+:root {
+  --wiki-bg: #1e1e1e;
+  --wiki-sidebar: #161616;
+  --wiki-panel: #252525;
+  --wiki-panel-alt: #2d2d2d;
+  --wiki-border: #3d3d3d;
+  --wiki-green: #3c8527;
+  --wiki-green-light: #52a535;
+  --wiki-blue-link: #6ab0f3;
+  --wiki-purple-badge: #7b42bc;
+  --wiki-text: #e6e6e6;
+  --wiki-muted: #a8a8a8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans', sans-serif;
+  background-color: var(--wiki-bg);
+  color: var(--wiki-text);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+a {
+  color: var(--wiki-blue-link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* --- LAYOUT GENERAL WIKI (SIDEBAR + CONTENIDO) --- */
+.wiki-wrapper {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  min-height: 100vh;
+}
+
+/* --- SIDEBAR IZQUIERDA --- */
+.wiki-sidebar {
+  background-color: var(--wiki-sidebar);
+  border-right: 1px solid var(--wiki-border);
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sidebar-logo {
+  text-align: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--wiki-border);
+  display: block;
+  color: #fff;
+}
+
+.sidebar-logo img {
+  width: 72px;
+  height: 72px;
+  image-rendering: pixelated;
+  margin-bottom: 6px;
+}
+
+.sidebar-logo span {
+  display: block;
+  font-family: 'Lucida Console', 'Consolas', 'Courier New', monospace
+, monospace;
+  font-size: 0.85rem;
+  color: #fff;
+}
+
+.sidebar-box {
+  background-color: #1c1c1c;
+  border: 1px solid var(--wiki-border);
+}
+
+.sidebar-box-title {
+  background-color: #2a2a2a;
+  padding: 6px 10px;
+  font-weight: 700;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  color: #ccc;
+  border-bottom: 1px solid var(--wiki-border);
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 8px 10px;
+}
+
+.sidebar-list li {
+  margin-bottom: 5px;
+  font-size: 0.82rem;
+}
+
+/* --- BARRA SUPERIOR DE BÚSQUEDA --- */
+.wiki-topbar {
+  background-color: #181818;
+  border-bottom: 1px solid var(--wiki-border);
+  padding: 10px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.wiki-tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.wiki-tab {
+  background-color: var(--wiki-panel);
+  border: 1px solid var(--wiki-border);
+  color: var(--wiki-text);
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.wiki-tab.active {
+  background-color: var(--wiki-bg);
+  border-bottom: 2px solid var(--wiki-green-light);
+}
+
+.wiki-search-wrap {
+  position: relative;
+  width: 300px;
+  max-width: 100%;
+}
+
+.wiki-search-input {
+  width: 100%;
+  background-color: #121212;
+  border: 1px solid var(--wiki-border);
+  color: #fff;
+  padding: 7px 12px;
+  font-size: 0.85rem;
+}
+
+.wiki-search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #181818;
+  border: 1px solid var(--wiki-border);
+  z-index: 999;
+  display: none;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.wiki-search-results a {
+  display: block;
+  padding: 8px 12px;
+  border-bottom: 1px solid #2a2a2a;
+  color: #fff;
+  font-size: 0.82rem;
+}
+
+.wiki-search-results a:hover {
+  background-color: var(--wiki-green);
+  text-decoration: none;
+}
+
+/* --- CONTENIDO PRINCIPAL (2 COLUMNAS COMO MINECRAFT WIKI) --- */
+.wiki-main {
+  padding: 20px 24px;
+}
+
+.wiki-grid-layout {
+  display: grid;
+  grid-template-columns: 1fr 310px;
+  gap: 20px;
+  align-items: start;
+}
+
+/* --- BANNERS SUPERIORES (LATEST / UPCOMING) --- */
+.wiki-banners {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.banner-card {
+  border: 1px solid var(--wiki-border);
+  background-color: var(--wiki-panel);
+  overflow: hidden;
+}
+
+.banner-header {
+  padding: 6px 10px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #202020;
+  border-bottom: 1px solid var(--wiki-border);
+}
+
+.badge-latest {
+  background-color: var(--wiki-green);
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 2px 7px;
+  border-radius: 2px;
+}
+
+.badge-upcoming {
+  background-color: var(--wiki-purple-badge);
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 2px 7px;
+  border-radius: 2px;
+}
+
+.banner-img {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  display: block;
+  background-color: #111;
+}
+
+.banner-footer {
+  padding: 8px 10px;
+  font-size: 0.8rem;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  background-color: #1c1c1c;
+}
+
+/* --- CUADRÍCULA DE CATEGORÍAS CON ÍCONOS --- */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(125px, 1fr));
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.cat-tile {
+  background-color: var(--wiki-panel);
+  border: 1px solid var(--wiki-border);
+  padding: 12px 8px;
+  text-align: center;
+  color: var(--wiki-text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.cat-tile:hover {
+  background-color: var(--wiki-panel-alt);
+  border-color: var(--wiki-green-light);
+  text-decoration: none;
+}
+
+.cat-icon-box {
+  width: 44px;
+  height: 44px;
+  background-color: #181818;
+  border: 1px solid #353535;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.cat-tile span {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* --- CAJAS DE WIKI (ABOUT / DID YOU KNOW / STATS) --- */
+.wiki-box {
+  background-color: var(--wiki-panel);
+  border: 1px solid var(--wiki-border);
+  margin-bottom: 16px;
+}
+
+.wiki-box-header {
+  background-color: #2f2f2f;
+  padding: 7px 12px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-bottom: 1px solid var(--wiki-border);
+}
+
+.wiki-box-header.green {
+  background-color: var(--wiki-green);
+  color: #fff;
+}
+
+.wiki-box-body {
+  padding: 12px;
+  font-size: 0.85rem;
+}
+
+.wiki-box-body ul {
+  padding-left: 18px;
+}
+
+.wiki-box-body li {
+  margin-bottom: 6px;
+}
+
+.wiki-welcome-box {
+  background-color: var(--wiki-panel);
+  border: 1px solid var(--wiki-border);
+  padding: 16px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.wiki-welcome-box h2 {
+  font-family: 'Lucida Console', 'Consolas', 'Courier New', monospace
+, monospace;
+  font-size: 1.15rem;
+  margin: 8px 0 6px;
+}
+
+.wiki-stats {
+  color: var(--wiki-blue-link);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+/* --- ARTÍCULO E INFOBOX --- */
+.article-layout {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 24px;
+  align-items: start;
+}
+
+.infobox {
+  background-color: var(--wiki-panel);
+  border: 1px solid var(--wiki-border);
+  font-size: 0.82rem;
+}
+
+.infobox-title {
+  background-color: var(--wiki-green);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  padding: 8px;
+  font-family: 'Lucida Console', 'Consolas', 'Courier New', monospace
+, monospace;
+}
+
+.infobox-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  background-color: #141414;
+  display: block;
+}
+
+.infobox table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.infobox th,
+.infobox td {
+  padding: 7px 10px;
+  border-top: 1px solid var(--wiki-border);
+  text-align: left;
+}
+
+.infobox th {
+  color: var(--wiki-muted);
+  width: 40%;
+}
+
+@media (max-width: 960px) {
+  .wiki-wrapper,
+  .wiki-grid-layout,
+  .wiki-banners,
+  .article-layout {
+    grid-template-columns: 1fr;
+  }
+}
